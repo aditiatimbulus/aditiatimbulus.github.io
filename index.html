@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>steganovich.my.id — notes &amp; write-ups</title>
+  <meta name="description" content="Catatan teknis, write-up CTF, eksperimen Python, dan dokumentasi proyek dari steganovich.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header class="site-header">
+      <div class="prompt-brand">
+        <a href="/">
+          <span class="prompt-user">steganovich</span><span class="prompt-at">@</span><span class="prompt-host">my.id</span><span class="prompt-path">:~$</span>
+        </a><span class="cursor" aria-hidden="true"></span>
+      </div>
+
+      <nav class="site-nav" aria-label="Navigasi utama">
+        <a href="#top" class="active">~/home</a>
+        <a href="#posts">~/posts</a>
+        <a href="#about">~/about</a>
+        <a href="https://github.com/aditiatimbulus" target="_blank" rel="noopener noreferrer">github</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="intro">
+        <p class="cmd">$ whoami</p>
+        <h1 class="intro-title">steganovich</h1>
+        <p class="intro-desc">
+          Catatan teknis seputar keamanan siber, write-up CTF, scripting Python, dan eksperimen Linux ringan.
+        </p>
+        <div class="status-line">
+          <span class="badge">status: online</span>
+          <span class="meta">host: github-pages</span>
+          <span class="meta">domain: steganovich.my.id</span>
+        </div>
+      </section>
+
+      <section id="posts" class="section">
+        <div class="section-head">
+          <h2><span class="cmd-inline">$</span> ls -la ./posts/</h2>
+          <span class="count">3 entries</span>
+        </div>
+
+        <ul class="post-list">
+          <li class="post-item">
+            <time datetime="2027-01-01">2027-01-01</time>
+            <div class="post-body">
+              <a href="#" class="post-title">Migrasi blog ke GitHub Pages + custom domain</a>
+              <p class="post-excerpt">Catatan singkat memindahkan steganovich.my.id dari Blogger ke hosting statis.</p>
+            </div>
+            <span class="tag">#web</span>
+          </li>
+
+          <li class="post-item">
+            <time datetime="2026-12-20">2026-12-20</time>
+            <div class="post-body">
+              <a href="#" class="post-title">Contoh write-up CTF: analisis metadata &amp; steganografi</a>
+              <p class="post-excerpt">Langkah cepat memeriksa string, exif, dan ekstraksi data tersembunyi di file gambar.</p>
+            </div>
+            <span class="tag">#ctf</span>
+          </li>
+
+          <li class="post-item">
+            <time datetime="2026-12-10">2026-12-10</time>
+            <div class="post-body">
+              <a href="#" class="post-title">Automasi ringan dengan Python di lingkungan Linux</a>
+              <p class="post-excerpt">Struktur skrip sederhana untuk membantu riset dan tugas harian di terminal.</p>
+            </div>
+            <span class="tag">#python</span>
+          </li>
+        </ul>
+      </section>
+
+      <section id="about" class="section">
+        <div class="section-head">
+          <h2><span class="cmd-inline">$</span> cat about.txt</h2>
+        </div>
+
+        <div class="terminal-box">
+          <p>
+            Situs ini dibuat seringan mungkin menggunakan HTML dan CSS statis murni tanpa framework berat.
+            Semua tulisan ditulis langsung dari repository <code>aditiatimbulus.github.io</code>.
+          </p>
+          <p class="links-row">
+            <span class="muted">links:</span>
+            <a href="https://github.com/aditiatimbulus" target="_blank" rel="noopener noreferrer">github.com/aditiatimbulus</a>
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>&copy; 2027 steganovich.my.id</span>
+      <span class="muted">static html + css</span>
+    </footer>
+  </div>
+</body>
+</html>
