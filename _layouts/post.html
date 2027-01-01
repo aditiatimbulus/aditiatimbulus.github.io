@@ -1,0 +1,45 @@
+---
+layout: default
+---
+<div class="breadcrumb">
+  <a href="{{ '/' | relative_url }}">~</a> / <a href="{{ '/#posts' | relative_url }}">posts</a> / {{ page.slug }}
+</div>
+
+<article>
+  <header class="article-header">
+    <p class="cmd">$ cat ./_posts/{{ page.date | date: "%Y-%m-%d" }}-{{ page.slug }}.md</p>
+    <h1 class="article-title">{{ page.title }}</h1>
+    <div class="article-meta">
+      <time datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: "%Y-%m-%d" }}</time>
+      {% if page.tags and page.tags.size > 0 %}
+        <span>&middot;</span>
+        {% for tag in page.tags %}
+          <span class="badge">#{{ tag }}</span>
+        {% endfor %}
+      {% endif %}
+    </div>
+  </header>
+
+  <div class="article-content">
+    {% if page.cover %}
+      <div class="article-cover">
+        <a href="{{ page.cover }}" target="_blank" rel="noopener noreferrer">
+          <img src="{{ page.cover }}" alt="{{ page.title | escape }}">
+        </a>
+      </div>
+    {% endif %}
+
+    {{ content }}
+  </div>
+
+  <nav class="post-nav" aria-label="Navigasi artikel">
+    {% if page.previous.url %}
+      <a class="back-link" href="{{ page.previous.url | relative_url }}">&larr; {{ page.previous.title }}</a>
+    {% else %}
+      <a class="back-link" href="{{ '/' | relative_url }}">&larr; kembali ke ~/home</a>
+    {% endif %}
+    {% if page.next.url %}
+      <a class="back-link" href="{{ page.next.url | relative_url }}">{{ page.next.title }} &rarr;</a>
+    {% endif %}
+  </nav>
+</article>

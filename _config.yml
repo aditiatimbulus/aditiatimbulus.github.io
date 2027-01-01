@@ -1,0 +1,11 @@
+title: steganovich.my.id
+description: Catatan teknis, write-up CTF, dan dokumentasi cybersecurity.
+url: "https://steganovich.my.id"
+baseurl: ""
+lang: id
+markdown: kramdown
+highlighter: rouge
+permalink: /posts/:slug/
+kramdown:
+  input: GFM
+  syntax_highlighter: rouge

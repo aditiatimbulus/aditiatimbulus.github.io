@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{% if page.title %}{{ page.title }} — {% endif %}{{ site.title }}</title>
+  <meta name="description" content="{{ page.description | default: site.description | escape }}">
+  <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+</head>
+<body>
+  <div class="container">
+    <header class="site-header">
+      <div class="prompt-brand">
+        <a href="{{ '/' | relative_url }}">
+          <span class="prompt-user">steganovich</span><span class="prompt-at">@</span><span class="prompt-host">my.id</span><span class="prompt-path">:~$</span>
+        </a><span class="cursor" aria-hidden="true"></span>
+      </div>
+      <nav class="site-nav" aria-label="Navigasi utama">
+        <a href="{{ '/' | relative_url }}">~/home</a>
+        <a href="{{ '/#posts' | relative_url }}">~/posts</a>
+        <a href="{{ '/#about' | relative_url }}">~/about</a>
+        <a href="https://github.com/aditiatimbulus" target="_blank" rel="noopener noreferrer">github</a>
+      </nav>
+    </header>
+
+    <main>
+      {{ content }}
+    </main>
+
+    <footer class="site-footer">
+      <p>exit 0 &middot; &copy; {{ site.time | date: "%Y" }} steganovich.my.id &middot; Powered by GitHub Pages + Markdown</p>
+    </footer>
+  </div>
+</body>
+</html>
